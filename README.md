@@ -19,6 +19,11 @@ Autoregressive neural operators are a natural fit for time-domain seismic wavefi
 - 🛡️ **Robust optimization**: Uses the **Smooth $L_1$ loss** ($\delta=1$) to prevent localized high-amplitude residuals from destabilizing gradients.
 - ⚡ **Higher OOD accuracy at lower training cost**: Matches uniform pushforward in-distribution, **beats it across all metrics on both out-of-distribution benchmarks (Marmousi & Otway)**, and cuts average training forward evaluations by **57.5%** (`2.55` vs. `6.00` calls/sample)!
 
+### 🏗️ Framework Overview
+<p align="center">
+  <img src="paper_plot/assets/pafno_framework.png" width="88%" alt="PAFNO Framework Overview"/>
+</p>
+
 ---
 
 ## 🎨 Visual Highlights (FlatFault-A)
