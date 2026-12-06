@@ -1,0 +1,481 @@
+case,suite,data_path,sample_index,resolution,interpolation,grid_spacing_m,source_xs,source_count,source_z,repeat,method,device,latency_ms
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,32.36060900235316
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,105.78189400257543
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,42.09563899348723
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,1,FNO,GPU,4.762417003803421
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,37.39121499529574
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,33.44929100421723
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,2,FNO,GPU,2.811016995110549
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,107.2910069997306
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,100.190195000323
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,38.35337700002128
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,29.5986869969056
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,100,bilinear,10.0,44,1,3,3,FNO,GPU,3.3357069987687282
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,102.23893800139194
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,29.512864995922428
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,1,FNO,GPU,2.8870620008092374
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,50.25446500076214
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,102.0963040064089
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,30.122939999273513
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,50.29571000341093
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,2,FNO,GPU,3.2271909949486144
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,105.42938800062984
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,50.98389199702069
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,32.64761200262001
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,100,bilinear,10.0,44,1,3,3,FNO,GPU,3.6992919995100237
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,32.32702699460788
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,104.44861600262811
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,1,FNO,GPU,2.958921999379527
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,60.1467579981545
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,105.99037799693178
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,55.377994998707436
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,2,FNO,GPU,5.759371000749525
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,31.204079001327045
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,3,FNO,GPU,3.3422269989387132
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,30.601641999965068
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,100.16167499998119
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,59.34200799674727
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,31.955026999639813
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,53.36351000005379
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,1,FNO,GPU,3.271542998845689
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,103.79423899576068
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,30.479490997095127
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,101.03971300122794
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,58.256294003513176
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,2,FNO,GPU,5.450182005006354
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,56.25970300025074
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,33.00392500386806
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,109.96807000628905
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,100,bilinear,10.0,44,1,3,3,FNO,GPU,2.6485070047783665
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,45.28199700143887
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,107.4213640022208
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,1,FNO,GPU,4.376543001853861
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,32.55992900085403
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,36.463987999013625
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,50.501019999501295
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,115.45490699791117
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,2,FNO,GPU,2.9203410012996756
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,3,FNO,GPU,2.554159000283107
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,101.55095200025244
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,48.61422700196272
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,35.61640399857424
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,36.71396299614571
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,1,FNO,GPU,3.8719869990018196
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,29.43104400037555
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,108.9538710002671
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,101.18240899464581
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,41.00072699657176
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,31.056699001055676
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,2,FNO,GPU,3.148757001326885
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,98.64017400104785
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,39.392236998537555
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,3,FNO,GPU,5.8274370021536015
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,28.979618997254875
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,98.65491600066889
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,35.871731997758616
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,104.1213870048523
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,1,FNO,GPU,3.20550399919739
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,2,FNO,GPU,2.292511002451647
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,110.89969600288896
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,37.44873500545509
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,99.64325799955986
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,3,FNO,GPU,6.893776000651997
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,36.14481799741043
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,94.8631419960293
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,103.17356800078414
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,1,FNO,GPU,2.853646998119075
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,37.59896999690682
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,33.296732006419916
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,104.34098000405356
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,98.15647300274577
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,33.8627719975193
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,31.83899699797621
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,2,FNO,GPU,3.2993450004141778
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,25.97764300298877
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,38.82802399311913
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,3,FNO,GPU,3.0589090019930154
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,101.25135300040711
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,39.279785996768624
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,1,FNO,GPU,3.254989998822566
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,106.42273799749091
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,77.44551799987676
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,104.25194800336612
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,77.83993399789324
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,2,FNO,GPU,5.092448998766486
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,36.82445499725873
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,77.01266100048088
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,38.90881699771853
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,110.03371600236278
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,100,bilinear,10.0,44,1,3,3,FNO,GPU,2.871527998649981
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,1,PAFNO,GPU,105.22344499622704
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,1,Deepwave CPU,CPU,42.41785500198603
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,1,FNO,GPU,5.025432998081669
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,1,Deepwave GPU,GPU,31.138325000938494
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,2,Deepwave CPU,CPU,39.73377900547348
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,2,PAFNO,GPU,103.54851200099802
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,2,FNO,GPU,2.6804610024555586
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,2,Deepwave GPU,GPU,36.416109003766906
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,3,FNO,GPU,3.846537001663819
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,3,PAFNO,GPU,105.24953799904324
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,3,Deepwave GPU,GPU,28.353438996418845
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,100,bilinear,10.0,44,1,3,3,Deepwave CPU,CPU,45.52633399725892
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,32.66007500496926
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.4312109966995195
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,116.18965100205969
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,225.14987199974712
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,2,FNO,GPU,5.277807998936623
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,117.01211600302486
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,31.297904999519233
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,222.54849900491536
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.460129999846686
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,226.20142500090878
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,30.459852001513354
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,113.99902300036047
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,220.06549800426
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,144.4031129940413
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.918334998365026
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,31.055293999088462
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,218.46852199814748
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,31.852742002229206
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,2,FNO,GPU,5.424376999144442
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,135.19970099878265
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,218.76744899782352
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,27.161268997588195
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,134.39884700346738
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,200,bilinear,10.0,89,1,6,3,FNO,GPU,4.484165998292156
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,219.4873970001936
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.65593899571104
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,30.496130995743442
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,139.58668900158955
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.688078995968681
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,29.52884499973152
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,219.0103589964565
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,147.32329500111518
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,219.5853699959116
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,3,FNO,GPU,4.944177002471406
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,145.7018390065059
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,32.10023499559611
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,139.76473700313363
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,218.43367000110447
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,29.053024998574983
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.861014000198338
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,130.89482299983501
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,218.21293699758826
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.614892997778952
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,31.112712000322063
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,32.192716003919486
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,221.23108799860347
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.0788389999070205
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,138.87040500412695
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,101.7995969959884
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,221.88885800278513
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,30.52582700183848
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,1,FNO,GPU,5.398738001531456
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,113.98037899925839
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.554382001515478
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,32.70551199966576
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,222.4151969930972
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,222.0185229962226
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.604853999102488
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,109.3223189964192
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,33.77313799865078
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,31.493377005972434
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,1,FNO,GPU,5.04203300079098
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,118.03169899940258
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,221.2313760028337
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,124.86032000015257
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,225.55955900315894
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,35.47419400274521
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.405674000736326
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,222.14751900173724
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,30.29784899990773
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.650327002513222
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,114.57172199880006
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,293.1697910025832
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,1,FNO,GPU,5.742510998970829
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,222.12455100088846
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,42.7217530013877
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,221.6040540006361
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,41.72535299585434
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,289.31745899899397
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.8473050046595745
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,282.3828129985486
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,222.0089039983577
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,41.2423800007673
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,200,bilinear,10.0,89,1,6,3,FNO,GPU,4.387294000480324
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,221.3289179999265
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,134.8208839990548
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,32.805608003400266
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.487853999307845
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.763532997458242
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,123.59995899896603
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,33.7216059997445
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,223.19063899340108
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.114714003866538
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,35.55809899989981
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,127.28066399722593
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,222.08988899365067
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,232.31547799514374
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.508594000071753
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,38.56459899543552
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,225.5736489969422
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,2,FNO,GPU,5.34725800389424
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,278.36540599673754
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,224.5913520018803
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,36.98978399916086
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,3,FNO,GPU,5.325336998794228
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,222.94530799990753
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,40.82981999818003
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,245.29971100128023
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,1,PAFNO,GPU,221.8634890014073
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,1,Deepwave GPU,GPU,28.596890995686408
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,1,Deepwave CPU,CPU,116.89675499656005
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,1,FNO,GPU,4.577330000756774
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,2,Deepwave GPU,GPU,29.69123599905288
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,2,Deepwave CPU,CPU,120.45879700599471
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,2,PAFNO,GPU,222.88802300317911
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,2,FNO,GPU,4.597245999320876
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,3,Deepwave CPU,CPU,113.23362099938095
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,3,FNO,GPU,4.550646997813601
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,3,Deepwave GPU,GPU,29.540994997660164
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,200,bilinear,10.0,89,1,6,3,PAFNO,GPU,224.56655100540956
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,724.536806003016
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,36.601610998332035
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,162.94610100158025
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,1,FNO,GPU,17.776895001588855
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,160.6109069980448
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,29.721676000917796
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.32078400143655
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,737.4097190040629
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,741.549637998105
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,169.04660600266652
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,3,FNO,GPU,16.692712997610215
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,30.906963998859283
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,1,FNO,GPU,16.7823439987842
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,755.5804069997976
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,177.8187189993332
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,35.41025499725947
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,156.2360419993638
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,2,FNO,GPU,17.630401998758316
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,33.59586500300793
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,737.0857880014228
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,30.03251300106058
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,722.4290940066567
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,3,FNO,GPU,15.646748994186055
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,178.13973200100008
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,719.9092290029512
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,28.65800400468288
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,1,FNO,GPU,17.25325199367944
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,170.15350199653767
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,146.8926180023118
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,713.4542270068778
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,28.637511997658294
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.71929599979194
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,3,FNO,GPU,16.38292899588123
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,155.23552700324217
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,712.7335789991776
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,30.275384000560734
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,741.466394996678
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,1,FNO,GPU,15.936418996716384
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,33.67103100026725
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,168.94645600405056
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,29.59082100278465
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,737.4880450006458
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,157.26264000113588
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.93878499645507
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,734.0649549951195
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,180.22193999786396
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,3,FNO,GPU,15.691175001848023
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,29.68303100351477
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,31.60624399606604
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,140.30202499998268
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,1,FNO,GPU,17.117086994403508
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,721.518827995169
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,28.288005996728316
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.70810900395736
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,140.4573590043583
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,709.7943020053208
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,151.02776500134496
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,3,FNO,GPU,16.753914002038073
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,710.9445050009526
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,28.97769000264816
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,32.75874099927023
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,149.1753959999187
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,734.2441719956696
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,1,FNO,GPU,15.907646004052367
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,729.3678900023224
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,156.14285100309644
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,32.127334001415875
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.553116001887247
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,721.9869020045735
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,30.902614998922218
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,135.76648399612168
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,300,bilinear,10.0,133,1,9,3,FNO,GPU,16.924219999054912
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,1,FNO,GPU,16.632541999570094
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,37.454915000125766
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,762.882795999758
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,297.77309099881677
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,42.78916199837113
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,2,FNO,GPU,17.068342000129633
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,280.12638200016227
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,745.4322519988636
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,39.34705899882829
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,3,FNO,GPU,17.234749997442123
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,279.5750000004773
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,729.7089190033148
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,1,FNO,GPU,15.942161000566557
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,30.9919350038399
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,728.3979010026087
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,168.64737000287278
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,2,FNO,GPU,17.511787998955697
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,151.79163300490472
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,749.4995390006807
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,31.06674000446219
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,29.5018210017588
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,164.57741700287443
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,3,FNO,GPU,17.21400899987202
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,740.9189979953226
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,282.7780059960787
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,39.65368599892827
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,1,FNO,GPU,17.263175002881326
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,762.9141739962506
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,742.989509999461
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,300.0766190016293
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,2,FNO,GPU,17.49540099990554
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,36.82342699903529
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,732.5323680051952
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,3,FNO,GPU,17.134395995526575
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,40.32309499598341
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,277.89135300554335
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,1,PAFNO,GPU,727.040264995594
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,1,Deepwave CPU,CPU,171.36659999960102
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,1,Deepwave GPU,GPU,37.78201500244904
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,1,FNO,GPU,16.78386099956697
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,2,Deepwave CPU,CPU,155.9970539965434
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,2,Deepwave GPU,GPU,34.589513001265004
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,2,FNO,GPU,16.529578999325167
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,2,PAFNO,GPU,735.748594001052
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,3,Deepwave GPU,GPU,34.27386499970453
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,3,FNO,GPU,16.248888001427986
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,3,Deepwave CPU,CPU,144.1812549965107
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,300,bilinear,10.0,133,1,9,3,PAFNO,GPU,737.4131180040422
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,194.10918100038543
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,1,FNO,GPU,30.968466999183875
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,29.422865001833998
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1416.9704300002195
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,194.67386699398048
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,32.47056299733231
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1444.5237209947663
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,2,FNO,GPU,32.090133005112875
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,234.23630099568982
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1451.2828690058086
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,3,FNO,GPU,32.802697001898196
+CurveVel-B-000,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,0,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,31.204455000988673
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,1,FNO,GPU,32.87692500452977
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,36.89485199720366
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,191.47071499901358
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1428.3304390046396
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,2,FNO,GPU,31.64572700188728
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,200.70600200415356
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,34.26317700359505
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1419.1046209962224
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,33.8700569991488
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,3,FNO,GPU,31.35400400060462
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1442.5665200033109
+CurveVel-B-001,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,1,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,193.5112270002719
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,30.615411000326276
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,175.4465989943128
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1426.14141300146
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,1,FNO,GPU,33.166477995109744
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1424.092590001237
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,175.6729210028425
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,28.832994001277257
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,2,FNO,GPU,32.053769995400216
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,158.59249400091358
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1401.5249939984642
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,3,FNO,GPU,31.15920599520905
+CurveVel-B-002,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,2,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,30.106722995697055
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,32.67072700691642
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1417.9647120035952
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,164.83496900036698
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,1,FNO,GPU,30.8698290027678
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,169.61792000074638
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1373.3376400050474
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,2,FNO,GPU,30.390856001758948
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,28.111768995586317
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1380.2287469952716
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,3,FNO,GPU,31.422800006112084
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,173.71822700079065
+CurveVel-B-003,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,3,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,32.83253400149988
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1457.893275997776
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,1,FNO,GPU,33.76477900019381
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,185.93287600378972
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,33.40148999996018
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,32.072403002530336
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,2,FNO,GPU,33.03956700256094
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,172.00600700016366
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1498.3084650011733
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1532.7901099954033
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,191.09741900319932
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,31.759876001160592
+CurveVel-B-004,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,4,400,bilinear,10.0,177,1,11,3,FNO,GPU,32.14133599976776
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,181.708592994255
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,1,FNO,GPU,31.82761299831327
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1463.0383730036556
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,31.68843399907928
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,191.6435419989284
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1450.5909369981964
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,2,FNO,GPU,31.734088006487582
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,31.185421998088714
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,32.596827993984334
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,3,FNO,GPU,31.555846995615866
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1437.4978470004862
+CurveVel-B-005,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,5,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,193.7350280059036
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,294.9692409965792
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1462.816211002064
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,45.480724998924416
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,1,FNO,GPU,33.46137699554674
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1442.1128340036375
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,326.94222099962644
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,2,FNO,GPU,34.09017399826553
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,41.44376299518626
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,306.28848200285574
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1461.525837003137
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,3,FNO,GPU,32.96843999851262
+CurveVel-B-006,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,6,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,40.86576300323941
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,1,FNO,GPU,33.79801499977475
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,205.3832639940083
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,33.2578250017832
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1445.5831390005187
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1447.6480220037047
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,2,FNO,GPU,32.409762003226206
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,32.22448399901623
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,221.0999279996031
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1472.0511900013662
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,30.40042400243692
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,204.86772099684458
+CurveVel-B-007,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,7,400,bilinear,10.0,177,1,11,3,FNO,GPU,32.102355995448306
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,40.07565500069177
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,356.00620599871036
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1437.1481889975257
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,1,FNO,GPU,32.37383600207977
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1433.7216799976886
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,44.777565002732445
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,2,FNO,GPU,33.138920996862
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,355.83092200249666
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,359.6903320067213
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,3,FNO,GPU,33.52696900401497
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1453.6258619991713
+CurveVel-B-008,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,8,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,39.90232299838681
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,1,PAFNO,GPU,1479.9284609980532
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,1,Deepwave CPU,CPU,200.7479730018531
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,1,FNO,GPU,34.27438500511926
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,1,Deepwave GPU,GPU,34.994254005141556
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,2,Deepwave CPU,CPU,187.84530099947006
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,2,Deepwave GPU,GPU,32.91893799905665
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,2,PAFNO,GPU,1493.1460000007064
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,2,FNO,GPU,32.23755899671232
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,3,Deepwave CPU,CPU,206.12109900685027
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,3,Deepwave GPU,GPU,31.448736001038924
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,3,FNO,GPU,32.60769600456115
+CurveVel-B-009,CurveVel-B,/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy,9,400,bilinear,10.0,177,1,11,3,PAFNO,GPU,1448.4423469984904

@@ -1,0 +1,106 @@
+{
+  "01CurveVel-A": {
+    "array_crop_xz": null,
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-A.npy",
+    "frame_index": 25,
+    "marmousi_crop_xz": null,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.06715843081474304,
+        "rmse": 0.0683901235461235
+      },
+      "FNO": {
+        "rel_l2": 0.1954166144132614,
+        "rmse": 0.19900058209896088
+      },
+      "PAFNO": {
+        "rel_l2": 0.0349595732986927,
+        "rmse": 0.03560073673725128
+      }
+    },
+    "sample_index": 493,
+    "source": {
+      "x": 21,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "02FlatFault-B": {
+    "array_crop_xz": null,
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-B.npy",
+    "frame_index": 25,
+    "marmousi_crop_xz": null,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.10071954131126404,
+        "rmse": 0.11972320079803467
+      },
+      "FNO": {
+        "rel_l2": 0.3800046741962433,
+        "rmse": 0.4517035484313965
+      },
+      "PAFNO": {
+        "rel_l2": 0.060200419276952744,
+        "rmse": 0.07155897468328476
+      }
+    },
+    "sample_index": 399,
+    "source": {
+      "x": 31,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "03FlatFault-A": {
+    "array_crop_xz": null,
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-A.npy",
+    "frame_index": 25,
+    "marmousi_crop_xz": null,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.07143425941467285,
+        "rmse": 0.09560131281614304
+      },
+      "FNO": {
+        "rel_l2": 0.28326430916786194,
+        "rmse": 0.37909600138664246
+      },
+      "PAFNO": {
+        "rel_l2": 0.030794911086559296,
+        "rmse": 0.04121319577097893
+      }
+    },
+    "sample_index": 292,
+    "source": {
+      "x": 41,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "04CurveVel-B": {
+    "array_crop_xz": null,
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+    "frame_index": 25,
+    "marmousi_crop_xz": null,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.1822618991136551,
+        "rmse": 0.21390485763549805
+      },
+      "FNO": {
+        "rel_l2": 0.5923284888267517,
+        "rmse": 0.6951640844345093
+      },
+      "PAFNO": {
+        "rel_l2": 0.06928946077823639,
+        "rmse": 0.08131898194551468
+      }
+    },
+    "sample_index": 486,
+    "source": {
+      "x": 51,
+      "z": 2
+    },
+    "time_s": 0.26
+  }
+}

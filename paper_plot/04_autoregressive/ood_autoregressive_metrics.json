@@ -1,0 +1,254 @@
+{
+  "140x140": {
+    "01Marmousi": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Marmousi_vel_140x140.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.6525476468682577,
+          "max_rel_l2": 0.6525476468682577,
+          "mean_rel_l2": 0.251708542488268
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.580434441142477,
+          "max_rel_l2": 0.580434441142477,
+          "mean_rel_l2": 0.21526384205324164
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 50,
+        "z": 4
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Marmousi"
+    },
+    "02SEGEAGE-Salt": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/SEGEAGE_vel_140x140.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.9469635264304304,
+          "max_rel_l2": 0.9469635264304304,
+          "mean_rel_l2": 0.3971699699942188
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.7756990904339646,
+          "max_rel_l2": 0.7756990904339646,
+          "mean_rel_l2": 0.32960798540641406
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 70,
+        "z": 8
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "SEG/EAGE Salt"
+    },
+    "03Otway": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Otway_vel_140x140.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.8271956022470056,
+          "max_rel_l2": 0.8271956022470056,
+          "mean_rel_l2": 0.3869530161097852
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.7556539376156545,
+          "max_rel_l2": 0.7556539376156545,
+          "mean_rel_l2": 0.34437791865008544
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 110,
+        "z": 16
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Otway"
+    },
+    "04Overthrust": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Overthrust_vel_140x140.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.7645030896967177,
+          "max_rel_l2": 0.7645030896967177,
+          "mean_rel_l2": 0.44337795342723807
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.7195397910310665,
+          "max_rel_l2": 0.7195397910310665,
+          "mean_rel_l2": 0.3788587034590904
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 110,
+        "z": 16
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Overthrust"
+    }
+  },
+  "70x70": {
+    "01Marmousi": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Marmousi_vel_70x70.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.6428775497678035,
+          "max_rel_l2": 0.6587424073261181,
+          "mean_rel_l2": 0.21797355702964757
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.5271859145899053,
+          "max_rel_l2": 0.5372801626737299,
+          "mean_rel_l2": 0.16783616406562607
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 25,
+        "z": 2
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Marmousi"
+    },
+    "02SEGEAGE-Salt": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/SEGEAGE_vel_70x70.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.9631152403594535,
+          "max_rel_l2": 0.9631152403594535,
+          "mean_rel_l2": 0.4060416463988614
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.7806845423419939,
+          "max_rel_l2": 0.7806845423419939,
+          "mean_rel_l2": 0.33154125940990425
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 35,
+        "z": 4
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "SEG/EAGE Salt"
+    },
+    "03Otway": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Otway_vel_70x70.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.8104277411189413,
+          "max_rel_l2": 0.8104277411189413,
+          "mean_rel_l2": 0.38193120792198737
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.749556500993344,
+          "max_rel_l2": 0.7567328970161495,
+          "mean_rel_l2": 0.3413144381411177
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 55,
+        "z": 8
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Otway"
+    },
+    "04Overthrust": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Overthrust_vel_70x70.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.7790064421465102,
+          "max_rel_l2": 0.7790064421465102,
+          "mean_rel_l2": 0.4450084369800683
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.7190005190583009,
+          "max_rel_l2": 0.7190005190583009,
+          "mean_rel_l2": 0.38162276315680616
+        }
+      },
+      "sample_index": null,
+      "source": {
+        "x": 55,
+        "z": 8
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "Overthrust"
+    }
+  }
+}

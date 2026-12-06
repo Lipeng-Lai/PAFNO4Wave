@@ -1,0 +1,59 @@
+data:
+  nx: 70
+  nz: 70
+  dx: 10.0
+  dz: 10.0
+  nt: 50
+  dt: 0.01
+  total_time_s: 0.5
+  history_steps: 5
+  prediction_steps: 45
+  sx: [21, 31, 41, 51]
+  source_z: 2
+  model_families: [CurveVel_A, FlatFault_B, Style_A]
+  base_path: dataset/openfwi_dataset/openfwi_dataset
+  wavefield_layout: nt_nx_nz
+  velocity_scale: 10000.0
+  stats_path: checkpoint/openfwi/normalization.npz
+
+train:
+  batch_size: 16
+  val_batch_size: 16
+  seed: 42
+  val_seed: 42
+  val_group_count: 20
+  num_workers: 0
+  parallel: false
+  output_dir: checkpoint/openfwi/ablation_pushforward/fixed_k2
+  save_freq: 20
+  resume: false
+  progressive_geometric_pushforward:
+    enabled: true
+    warmup_epochs: 0
+    max_unroll_steps: 2
+    p_min: 1.0
+    p_max: 1.0
+    schedule: fixed
+    distribution: fixed
+    temporal_passes: 45
+    gradient_accumulation_steps: 5
+    sample_per_sample: true
+    continuous_feedback: true
+    stop_gradient_rollin: true
+    terminal_supervision_only: true
+  adam:
+    epochs: 100
+    learning_rate: 3.0e-4
+    eta_min: 1.0e-6
+  loss:
+    name: huber
+    huber_delta: 1.0
+
+model:
+  name: fno2d
+  modes: [16, 16]
+  width: 128
+  depth: 4
+  activation: silu
+  in_channels: 6
+  out_channels: 1

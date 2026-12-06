@@ -1,0 +1,126 @@
+OpenFWI samples: 2400
+Loading training normalization stats from /home/llp/data/forward/PAFNO_benchmark/checkpoint/openfwi/normalization.npz...
+split: train=2320, val=80, validation groups=20
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_06/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_123/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_146/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_169/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_02/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_102/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_113/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_177/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_183/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_19/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_24/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_25/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_36/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_54/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_09/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_128/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_144/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_194/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_22/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_23/vel.npy
+device=cuda; dataset=openfwi; autoregressive=False
+Starting training from scratch (resume=False).
+[2026-08-05 09:36:06] Epoch [1/100], LR: 2.999262e-04, Train Huber(delta=1): 0.22119299, Train RelL2: 1.00398010, Val Huber(delta=1): 0.22088045, Val RelL2: 1.00353897
+[2026-08-05 09:36:18] Epoch [2/100], LR: 2.997050e-04, Train Huber(delta=1): 0.21967948, Train RelL2: 1.00067218, Val Huber(delta=1): 0.21998075, Val RelL2: 0.99714781
+[2026-08-05 09:36:30] Epoch [3/100], LR: 2.993365e-04, Train Huber(delta=1): 0.21922033, Train RelL2: 0.99728219, Val Huber(delta=1): 0.21933979, Val RelL2: 0.99430839
+[2026-08-05 09:36:42] Epoch [4/100], LR: 2.988211e-04, Train Huber(delta=1): 0.21154092, Train RelL2: 0.94866263, Val Huber(delta=1): 0.20292881, Val RelL2: 0.89426558
+[2026-08-05 09:36:55] Epoch [5/100], LR: 2.981594e-04, Train Huber(delta=1): 0.20055384, Train RelL2: 0.88873726, Val Huber(delta=1): 0.19230135, Val RelL2: 0.85033120
+[2026-08-05 09:37:07] Epoch [6/100], LR: 2.973519e-04, Train Huber(delta=1): 0.17097490, Train RelL2: 0.78088987, Val Huber(delta=1): 0.16045573, Val RelL2: 0.74030273
+[2026-08-05 09:37:20] Epoch [7/100], LR: 2.963996e-04, Train Huber(delta=1): 0.15002593, Train RelL2: 0.70787661, Val Huber(delta=1): 0.14324456, Val RelL2: 0.68471129
+[2026-08-05 09:37:32] Epoch [8/100], LR: 2.953032e-04, Train Huber(delta=1): 0.13315431, Train RelL2: 0.65035001, Val Huber(delta=1): 0.12928466, Val RelL2: 0.63397665
+[2026-08-05 09:37:45] Epoch [9/100], LR: 2.940639e-04, Train Huber(delta=1): 0.12228272, Train RelL2: 0.61368948, Val Huber(delta=1): 0.11846973, Val RelL2: 0.60108460
+[2026-08-05 09:37:57] Epoch [10/100], LR: 2.926829e-04, Train Huber(delta=1): 0.11607020, Train RelL2: 0.59211211, Val Huber(delta=1): 0.11757943, Val RelL2: 0.59782968
+[2026-08-05 09:38:10] Epoch [11/100], LR: 2.911617e-04, Train Huber(delta=1): 0.10721688, Train RelL2: 0.56224620, Val Huber(delta=1): 0.10767329, Val RelL2: 0.56117729
+[2026-08-05 09:38:22] Epoch [12/100], LR: 2.895016e-04, Train Huber(delta=1): 0.10194348, Train RelL2: 0.54370267, Val Huber(delta=1): 0.10127073, Val RelL2: 0.53923819
+[2026-08-05 09:38:35] Epoch [13/100], LR: 2.877043e-04, Train Huber(delta=1): 0.09730914, Train RelL2: 0.52711849, Val Huber(delta=1): 0.09861780, Val RelL2: 0.53303461
+[2026-08-05 09:38:47] Epoch [14/100], LR: 2.857716e-04, Train Huber(delta=1): 0.09422033, Train RelL2: 0.51580017, Val Huber(delta=1): 0.09419775, Val RelL2: 0.51461844
+[2026-08-05 09:39:00] Epoch [15/100], LR: 2.837055e-04, Train Huber(delta=1): 0.09139732, Train RelL2: 0.50550111, Val Huber(delta=1): 0.09090473, Val RelL2: 0.50305389
+[2026-08-05 09:39:12] Epoch [16/100], LR: 2.815078e-04, Train Huber(delta=1): 0.08633532, Train RelL2: 0.48722770, Val Huber(delta=1): 0.08774439, Val RelL2: 0.49208385
+[2026-08-05 09:39:25] Epoch [17/100], LR: 2.791809e-04, Train Huber(delta=1): 0.08651158, Train RelL2: 0.48679196, Val Huber(delta=1): 0.09309166, Val RelL2: 0.51223778
+[2026-08-05 09:39:37] Epoch [18/100], LR: 2.767270e-04, Train Huber(delta=1): 0.08086286, Train RelL2: 0.46658692, Val Huber(delta=1): 0.08305316, Val RelL2: 0.47475914
+[2026-08-05 09:39:50] Epoch [19/100], LR: 2.741485e-04, Train Huber(delta=1): 0.07867738, Train RelL2: 0.45794215, Val Huber(delta=1): 0.08220217, Val RelL2: 0.47054990
+[2026-08-05 09:40:02] Epoch [20/100], LR: 2.714480e-04, Train Huber(delta=1): 0.07684474, Train RelL2: 0.45074243, Val Huber(delta=1): 0.07914584, Val RelL2: 0.45884808
+[2026-08-05 09:40:15] Epoch [21/100], LR: 2.686282e-04, Train Huber(delta=1): 0.07556264, Train RelL2: 0.44547754, Val Huber(delta=1): 0.08060407, Val RelL2: 0.46492290
+[2026-08-05 09:40:27] Epoch [22/100], LR: 2.656917e-04, Train Huber(delta=1): 0.07489732, Train RelL2: 0.44221917, Val Huber(delta=1): 0.07727541, Val RelL2: 0.45062305
+[2026-08-05 09:40:39] Epoch [23/100], LR: 2.626416e-04, Train Huber(delta=1): 0.07257908, Train RelL2: 0.43342724, Val Huber(delta=1): 0.08285549, Val RelL2: 0.47297010
+[2026-08-05 09:40:51] Epoch [24/100], LR: 2.594808e-04, Train Huber(delta=1): 0.07182655, Train RelL2: 0.43012579, Val Huber(delta=1): 0.07636740, Val RelL2: 0.44782179
+[2026-08-05 09:41:04] Epoch [25/100], LR: 2.562125e-04, Train Huber(delta=1): 0.06981750, Train RelL2: 0.42231295, Val Huber(delta=1): 0.07505496, Val RelL2: 0.44274138
+[2026-08-05 09:41:17] Epoch [26/100], LR: 2.528398e-04, Train Huber(delta=1): 0.06932151, Train RelL2: 0.42005797, Val Huber(delta=1): 0.07265751, Val RelL2: 0.43085019
+[2026-08-05 09:41:29] Epoch [27/100], LR: 2.493661e-04, Train Huber(delta=1): 0.06700215, Train RelL2: 0.41093885, Val Huber(delta=1): 0.07232786, Val RelL2: 0.42971504
+[2026-08-05 09:41:42] Epoch [28/100], LR: 2.457949e-04, Train Huber(delta=1): 0.06604641, Train RelL2: 0.40710076, Val Huber(delta=1): 0.07338382, Val RelL2: 0.43597781
+[2026-08-05 09:41:54] Epoch [29/100], LR: 2.421296e-04, Train Huber(delta=1): 0.06496138, Train RelL2: 0.40266474, Val Huber(delta=1): 0.06945876, Val RelL2: 0.41830541
+[2026-08-05 09:42:06] Epoch [30/100], LR: 2.383739e-04, Train Huber(delta=1): 0.06350206, Train RelL2: 0.39678916, Val Huber(delta=1): 0.06882788, Val RelL2: 0.41682845
+[2026-08-05 09:42:19] Epoch [31/100], LR: 2.345315e-04, Train Huber(delta=1): 0.06418306, Train RelL2: 0.39891220, Val Huber(delta=1): 0.06894613, Val RelL2: 0.41545366
+[2026-08-05 09:42:32] Epoch [32/100], LR: 2.306061e-04, Train Huber(delta=1): 0.06162292, Train RelL2: 0.38901803, Val Huber(delta=1): 0.06757251, Val RelL2: 0.41105530
+[2026-08-05 09:42:45] Epoch [33/100], LR: 2.266017e-04, Train Huber(delta=1): 0.06230093, Train RelL2: 0.39123035, Val Huber(delta=1): 0.06899037, Val RelL2: 0.41768518
+[2026-08-05 09:42:57] Epoch [34/100], LR: 2.225222e-04, Train Huber(delta=1): 0.06169489, Train RelL2: 0.38863586, Val Huber(delta=1): 0.06929050, Val RelL2: 0.41844886
+[2026-08-05 09:43:09] Epoch [35/100], LR: 2.183716e-04, Train Huber(delta=1): 0.06052107, Train RelL2: 0.38389047, Val Huber(delta=1): 0.06724111, Val RelL2: 0.41051495
+[2026-08-05 09:43:21] Epoch [36/100], LR: 2.141540e-04, Train Huber(delta=1): 0.05865913, Train RelL2: 0.37668053, Val Huber(delta=1): 0.06710578, Val RelL2: 0.41003866
+[2026-08-05 09:43:34] Epoch [37/100], LR: 2.098736e-04, Train Huber(delta=1): 0.05837815, Train RelL2: 0.37531032, Val Huber(delta=1): 0.06873016, Val RelL2: 0.41704242
+[2026-08-05 09:43:46] Epoch [38/100], LR: 2.055346e-04, Train Huber(delta=1): 0.05797049, Train RelL2: 0.37346942, Val Huber(delta=1): 0.06441257, Val RelL2: 0.39824321
+[2026-08-05 09:43:59] Epoch [39/100], LR: 2.011413e-04, Train Huber(delta=1): 0.05703504, Train RelL2: 0.36960513, Val Huber(delta=1): 0.06413320, Val RelL2: 0.39659609
+[2026-08-05 09:44:11] Epoch [40/100], LR: 1.966980e-04, Train Huber(delta=1): 0.05641420, Train RelL2: 0.36706520, Val Huber(delta=1): 0.06362942, Val RelL2: 0.39326945
+[2026-08-05 09:44:24] Epoch [41/100], LR: 1.922092e-04, Train Huber(delta=1): 0.05624478, Train RelL2: 0.36615956, Val Huber(delta=1): 0.06331857, Val RelL2: 0.39300899
+[2026-08-05 09:44:37] Epoch [42/100], LR: 1.876791e-04, Train Huber(delta=1): 0.05551866, Train RelL2: 0.36312701, Val Huber(delta=1): 0.06226273, Val RelL2: 0.38809442
+[2026-08-05 09:44:50] Epoch [43/100], LR: 1.831124e-04, Train Huber(delta=1): 0.05507083, Train RelL2: 0.36119387, Val Huber(delta=1): 0.06253598, Val RelL2: 0.38892871
+[2026-08-05 09:45:02] Epoch [44/100], LR: 1.785135e-04, Train Huber(delta=1): 0.05448278, Train RelL2: 0.35861971, Val Huber(delta=1): 0.06185986, Val RelL2: 0.38640723
+[2026-08-05 09:45:14] Epoch [45/100], LR: 1.738870e-04, Train Huber(delta=1): 0.05419903, Train RelL2: 0.35743816, Val Huber(delta=1): 0.06162169, Val RelL2: 0.38579658
+[2026-08-05 09:45:27] Epoch [46/100], LR: 1.692373e-04, Train Huber(delta=1): 0.05326256, Train RelL2: 0.35364652, Val Huber(delta=1): 0.06242971, Val RelL2: 0.38940623
+[2026-08-05 09:45:39] Epoch [47/100], LR: 1.645692e-04, Train Huber(delta=1): 0.05323977, Train RelL2: 0.35343120, Val Huber(delta=1): 0.06068938, Val RelL2: 0.38183836
+[2026-08-05 09:45:52] Epoch [48/100], LR: 1.598872e-04, Train Huber(delta=1): 0.05308515, Train RelL2: 0.35263924, Val Huber(delta=1): 0.06121015, Val RelL2: 0.38449985
+[2026-08-05 09:46:04] Epoch [49/100], LR: 1.551959e-04, Train Huber(delta=1): 0.05252063, Train RelL2: 0.35025948, Val Huber(delta=1): 0.06084911, Val RelL2: 0.38120509
+[2026-08-05 09:46:17] Epoch [50/100], LR: 1.505000e-04, Train Huber(delta=1): 0.05179267, Train RelL2: 0.34731761, Val Huber(delta=1): 0.06028014, Val RelL2: 0.37875344
+[2026-08-05 09:46:29] Epoch [51/100], LR: 1.458041e-04, Train Huber(delta=1): 0.05159764, Train RelL2: 0.34628962, Val Huber(delta=1): 0.06046520, Val RelL2: 0.37950888
+[2026-08-05 09:46:42] Epoch [52/100], LR: 1.411128e-04, Train Huber(delta=1): 0.05104473, Train RelL2: 0.34404532, Val Huber(delta=1): 0.05978230, Val RelL2: 0.37650531
+[2026-08-05 09:46:54] Epoch [53/100], LR: 1.364308e-04, Train Huber(delta=1): 0.05133334, Train RelL2: 0.34511232, Val Huber(delta=1): 0.06050196, Val RelL2: 0.38066001
+[2026-08-05 09:47:06] Epoch [54/100], LR: 1.317627e-04, Train Huber(delta=1): 0.05064329, Train RelL2: 0.34227774, Val Huber(delta=1): 0.05982393, Val RelL2: 0.37695910
+[2026-08-05 09:47:19] Epoch [55/100], LR: 1.271130e-04, Train Huber(delta=1): 0.04994098, Train RelL2: 0.33937344, Val Huber(delta=1): 0.05858856, Val RelL2: 0.37222545
+[2026-08-05 09:47:31] Epoch [56/100], LR: 1.224865e-04, Train Huber(delta=1): 0.05012698, Train RelL2: 0.34001167, Val Huber(delta=1): 0.05932826, Val RelL2: 0.37547261
+[2026-08-05 09:47:43] Epoch [57/100], LR: 1.178876e-04, Train Huber(delta=1): 0.04984227, Train RelL2: 0.33874529, Val Huber(delta=1): 0.05858166, Val RelL2: 0.37175897
+[2026-08-05 09:47:56] Epoch [58/100], LR: 1.133209e-04, Train Huber(delta=1): 0.04936896, Train RelL2: 0.33677483, Val Huber(delta=1): 0.05828955, Val RelL2: 0.37121992
+[2026-08-05 09:48:09] Epoch [59/100], LR: 1.087908e-04, Train Huber(delta=1): 0.04897626, Train RelL2: 0.33510663, Val Huber(delta=1): 0.05847673, Val RelL2: 0.37109102
+[2026-08-05 09:48:22] Epoch [60/100], LR: 1.043020e-04, Train Huber(delta=1): 0.04890420, Train RelL2: 0.33477616, Val Huber(delta=1): 0.05801923, Val RelL2: 0.36975160
+[2026-08-05 09:48:34] Epoch [61/100], LR: 9.985868e-05, Train Huber(delta=1): 0.04865057, Train RelL2: 0.33362822, Val Huber(delta=1): 0.05809699, Val RelL2: 0.36963179
+[2026-08-05 09:48:47] Epoch [62/100], LR: 9.546538e-05, Train Huber(delta=1): 0.04828594, Train RelL2: 0.33212391, Val Huber(delta=1): 0.05815668, Val RelL2: 0.36952002
+[2026-08-05 09:49:00] Epoch [63/100], LR: 9.112639e-05, Train Huber(delta=1): 0.04834006, Train RelL2: 0.33229569, Val Huber(delta=1): 0.05791687, Val RelL2: 0.36913221
+[2026-08-05 09:49:13] Epoch [64/100], LR: 8.684600e-05, Train Huber(delta=1): 0.04791094, Train RelL2: 0.33045149, Val Huber(delta=1): 0.05728789, Val RelL2: 0.36654503
+[2026-08-05 09:49:25] Epoch [65/100], LR: 8.262842e-05, Train Huber(delta=1): 0.04797151, Train RelL2: 0.33060231, Val Huber(delta=1): 0.05781441, Val RelL2: 0.36883477
+[2026-08-05 09:49:38] Epoch [66/100], LR: 7.847783e-05, Train Huber(delta=1): 0.04752791, Train RelL2: 0.32882950, Val Huber(delta=1): 0.05743724, Val RelL2: 0.36739963
+[2026-08-05 09:49:50] Epoch [67/100], LR: 7.439831e-05, Train Huber(delta=1): 0.04736073, Train RelL2: 0.32802463, Val Huber(delta=1): 0.05726071, Val RelL2: 0.36634791
+[2026-08-05 09:50:03] Epoch [68/100], LR: 7.039389e-05, Train Huber(delta=1): 0.04711155, Train RelL2: 0.32701162, Val Huber(delta=1): 0.05737321, Val RelL2: 0.36706414
+[2026-08-05 09:50:15] Epoch [69/100], LR: 6.646854e-05, Train Huber(delta=1): 0.04691324, Train RelL2: 0.32611468, Val Huber(delta=1): 0.05734330, Val RelL2: 0.36714468
+[2026-08-05 09:50:27] Epoch [70/100], LR: 6.262610e-05, Train Huber(delta=1): 0.04676549, Train RelL2: 0.32546927, Val Huber(delta=1): 0.05667272, Val RelL2: 0.36380265
+[2026-08-05 09:50:40] Epoch [71/100], LR: 5.887040e-05, Train Huber(delta=1): 0.04660738, Train RelL2: 0.32477774, Val Huber(delta=1): 0.05668520, Val RelL2: 0.36344122
+[2026-08-05 09:50:53] Epoch [72/100], LR: 5.520511e-05, Train Huber(delta=1): 0.04652148, Train RelL2: 0.32438009, Val Huber(delta=1): 0.05764189, Val RelL2: 0.36836070
+[2026-08-05 09:51:05] Epoch [73/100], LR: 5.163388e-05, Train Huber(delta=1): 0.04643532, Train RelL2: 0.32398159, Val Huber(delta=1): 0.05701979, Val RelL2: 0.36590976
+[2026-08-05 09:51:17] Epoch [74/100], LR: 4.816021e-05, Train Huber(delta=1): 0.04619509, Train RelL2: 0.32296949, Val Huber(delta=1): 0.05656721, Val RelL2: 0.36357160
+[2026-08-05 09:51:29] Epoch [75/100], LR: 4.478754e-05, Train Huber(delta=1): 0.04620618, Train RelL2: 0.32301160, Val Huber(delta=1): 0.05640335, Val RelL2: 0.36241230
+[2026-08-05 09:51:42] Epoch [76/100], LR: 4.151919e-05, Train Huber(delta=1): 0.04602669, Train RelL2: 0.32222961, Val Huber(delta=1): 0.05652620, Val RelL2: 0.36296502
+[2026-08-05 09:51:54] Epoch [77/100], LR: 3.835840e-05, Train Huber(delta=1): 0.04588377, Train RelL2: 0.32159847, Val Huber(delta=1): 0.05672226, Val RelL2: 0.36412256
+[2026-08-05 09:52:07] Epoch [78/100], LR: 3.530827e-05, Train Huber(delta=1): 0.04580089, Train RelL2: 0.32121077, Val Huber(delta=1): 0.05618845, Val RelL2: 0.36181138
+[2026-08-05 09:52:19] Epoch [79/100], LR: 3.237183e-05, Train Huber(delta=1): 0.04569104, Train RelL2: 0.32077623, Val Huber(delta=1): 0.05665279, Val RelL2: 0.36402929
+[2026-08-05 09:52:32] Epoch [80/100], LR: 2.955196e-05, Train Huber(delta=1): 0.04560349, Train RelL2: 0.32036739, Val Huber(delta=1): 0.05609589, Val RelL2: 0.36164829
+[2026-08-05 09:52:44] Epoch [81/100], LR: 2.685145e-05, Train Huber(delta=1): 0.04545671, Train RelL2: 0.31972339, Val Huber(delta=1): 0.05646335, Val RelL2: 0.36309043
+[2026-08-05 09:52:57] Epoch [82/100], LR: 2.427298e-05, Train Huber(delta=1): 0.04540834, Train RelL2: 0.31953774, Val Huber(delta=1): 0.05598302, Val RelL2: 0.36077940
+[2026-08-05 09:53:09] Epoch [83/100], LR: 2.181907e-05, Train Huber(delta=1): 0.04538832, Train RelL2: 0.31943680, Val Huber(delta=1): 0.05586498, Val RelL2: 0.36051918
+[2026-08-05 09:53:22] Epoch [84/100], LR: 1.949215e-05, Train Huber(delta=1): 0.04532087, Train RelL2: 0.31911856, Val Huber(delta=1): 0.05582854, Val RelL2: 0.36004332
+[2026-08-05 09:53:35] Epoch [85/100], LR: 1.729452e-05, Train Huber(delta=1): 0.04524863, Train RelL2: 0.31883692, Val Huber(delta=1): 0.05588477, Val RelL2: 0.36037560
+[2026-08-05 09:53:47] Epoch [86/100], LR: 1.522836e-05, Train Huber(delta=1): 0.04515937, Train RelL2: 0.31845827, Val Huber(delta=1): 0.05587515, Val RelL2: 0.36045926
+[2026-08-05 09:53:59] Epoch [87/100], LR: 1.329568e-05, Train Huber(delta=1): 0.04508379, Train RelL2: 0.31808575, Val Huber(delta=1): 0.05615673, Val RelL2: 0.36186789
+[2026-08-05 09:54:12] Epoch [88/100], LR: 1.149842e-05, Train Huber(delta=1): 0.04508239, Train RelL2: 0.31806329, Val Huber(delta=1): 0.05593317, Val RelL2: 0.36085274
+[2026-08-05 09:54:24] Epoch [89/100], LR: 9.838325e-06, Train Huber(delta=1): 0.04499006, Train RelL2: 0.31772862, Val Huber(delta=1): 0.05598495, Val RelL2: 0.36105202
+[2026-08-05 09:54:36] Epoch [90/100], LR: 8.317051e-06, Train Huber(delta=1): 0.04496130, Train RelL2: 0.31755298, Val Huber(delta=1): 0.05583134, Val RelL2: 0.36029429
+[2026-08-05 09:54:49] Epoch [91/100], LR: 6.936094e-06, Train Huber(delta=1): 0.04491797, Train RelL2: 0.31734499, Val Huber(delta=1): 0.05581187, Val RelL2: 0.36019946
+[2026-08-05 09:55:01] Epoch [92/100], LR: 5.696817e-06, Train Huber(delta=1): 0.04488452, Train RelL2: 0.31726327, Val Huber(delta=1): 0.05582798, Val RelL2: 0.36027157
+[2026-08-05 09:55:13] Epoch [93/100], LR: 4.600444e-06, Train Huber(delta=1): 0.04485835, Train RelL2: 0.31712815, Val Huber(delta=1): 0.05605901, Val RelL2: 0.36137685
+[2026-08-05 09:55:25] Epoch [94/100], LR: 3.648056e-06, Train Huber(delta=1): 0.04485258, Train RelL2: 0.31708754, Val Huber(delta=1): 0.05595993, Val RelL2: 0.36094107
+[2026-08-05 09:55:38] Epoch [95/100], LR: 2.840593e-06, Train Huber(delta=1): 0.04486603, Train RelL2: 0.31714654, Val Huber(delta=1): 0.05578732, Val RelL2: 0.36013596
+[2026-08-05 09:55:50] Epoch [96/100], LR: 2.178852e-06, Train Huber(delta=1): 0.04480550, Train RelL2: 0.31687489, Val Huber(delta=1): 0.05564579, Val RelL2: 0.35947327
+[2026-08-05 09:56:02] Epoch [97/100], LR: 1.663486e-06, Train Huber(delta=1): 0.04481959, Train RelL2: 0.31696800, Val Huber(delta=1): 0.05582661, Val RelL2: 0.36031654
+[2026-08-05 09:56:15] Epoch [98/100], LR: 1.295004e-06, Train Huber(delta=1): 0.04479340, Train RelL2: 0.31674956, Val Huber(delta=1): 0.05566054, Val RelL2: 0.35948316
+[2026-08-05 09:56:27] Epoch [99/100], LR: 1.073769e-06, Train Huber(delta=1): 0.04477932, Train RelL2: 0.31677234, Val Huber(delta=1): 0.05577360, Val RelL2: 0.36007227
+[2026-08-05 09:56:39] Epoch [100/100], LR: 1.000000e-06, Train Huber(delta=1): 0.04477655, Train RelL2: 0.31677346, Val Huber(delta=1): 0.05575592, Val RelL2: 0.35999858
+Training complete; best validation RelL2=0.35947327

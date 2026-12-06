@@ -1,0 +1,53 @@
+data:
+  nx: 70
+  nz: 70
+  dx: 10.0
+  dz: 10.0
+  nt: 50
+  dt: 0.01
+  total_time_s: 0.5
+  history_steps: 0
+  prediction_steps: 0
+  sx:
+  - 21
+  - 31
+  - 41
+  - 51
+  source_z: 2
+  model_families:
+  - CurveVel_A
+  - FlatFault_B
+  - Style_A
+  base_path: /home/llp/data/forward/PAFNO4Wave/dataset/openfwi_dataset/openfwi_dataset
+  wavefield_layout: nt_nx_nz
+  velocity_scale: 10000.0
+  stats_path: /home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/normalization.npz
+train:
+  batch_size: 16
+  val_batch_size: 16
+  seed: 42
+  val_seed: 42
+  val_group_count: 20
+  num_workers: 0
+  parallel: false
+  output_dir: /home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/FNO
+  save_freq: 10
+  resume: false
+  adam:
+    epochs: 100
+    learning_rate: 0.0003
+    eta_min: 1.0e-06
+  loss:
+    name: huber
+    huber_delta: 1.0
+model:
+  name: fno2d
+  modes:
+  - 16
+  - 16
+  width: 128
+  depth: 4
+  activation: silu
+  in_channels: 2
+  out_channels: 50
+gpu_num: 8

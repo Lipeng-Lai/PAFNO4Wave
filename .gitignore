@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.tar
+*.tar.gz
+dataset/
+logs/
+review.md
+v1.md
+v2.md
+v3.md
+v4.md
+decision_*.pdf
+peer-review_*.pdf
+*用户手册*.pdf
+paper_plot/seimisc_record/CurveVel-A_idx250_*

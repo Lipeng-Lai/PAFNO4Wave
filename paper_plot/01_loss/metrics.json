@@ -1,0 +1,37 @@
+{
+  "FNO": {
+    "log_paths": [
+      "/home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/FNO/2026_08_05_0935_runlog.txt"
+    ],
+    "last_epoch": 100,
+    "final_train_huber": 0.04477655,
+    "final_validation_p0_huber": 0.05575592,
+    "best_validation_p0_epoch": 96,
+    "best_validation_p0_huber": 0.05564579,
+    "validation_note": "ordinary one-shot validation (P is not applicable)"
+  },
+  "AFNO": {
+    "log_paths": [
+      "/home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/AFNO/2026_07_23_1550_runlog.txt",
+      "/home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/AFNO/2026_07_24_1007_runlog.txt"
+    ],
+    "last_epoch": 100,
+    "final_train_huber": 0.0001963,
+    "final_validation_p0_huber": 0.00698077,
+    "best_validation_p0_epoch": 98,
+    "best_validation_p0_huber": 0.00681993,
+    "validation_note": "pure autoregressive validation with P=0"
+  },
+  "PAFNO": {
+    "log_paths": [
+      "/home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/PAFNO/2026_08_03_2336_runlog.txt",
+      "/home/llp/data/forward/PAFNO4Wave/checkpoint/openfwi/PAFNO/2026_08_04_1409_runlog.txt"
+    ],
+    "last_epoch": 100,
+    "final_train_huber": 0.00067329,
+    "final_validation_p0_huber": 0.00336968,
+    "best_validation_p0_epoch": 91,
+    "best_validation_p0_huber": 0.00329305,
+    "validation_note": "pure autoregressive validation with P=0"
+  }
+}

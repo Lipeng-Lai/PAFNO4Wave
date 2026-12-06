@@ -1,0 +1,25 @@
+OpenFWI samples: 2400
+Loading training normalization stats from /home/llp/data/forward/PAFNO_benchmark/checkpoint/openfwi/normalization.npz...
+split: train=2320, val=80, validation groups=20
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_06/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_123/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_146/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/CurveVel_A/CurveVel_A_169/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_02/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_102/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_113/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_177/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_183/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_19/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_24/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_25/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_36/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/FlatFault_B/FlatFault_B_54/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_09/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_128/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_144/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_194/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_22/vel.npy
+  val: /home/llp/data/forward/PAFNO_benchmark/dataset/openfwi_dataset/openfwi_dataset/Style_A/Style_A_23/vel.npy
+device=cuda; dataset=openfwi; autoregressive=True
+Starting training from scratch (resume=False).

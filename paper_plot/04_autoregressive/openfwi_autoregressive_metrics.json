@@ -1,0 +1,254 @@
+{
+  "140x140": {
+    "01CurveVel-A": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-A.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.35859307476348834,
+          "max_rel_l2": 0.35859307476348834,
+          "mean_rel_l2": 0.14131118078889576
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.30710395599032136,
+          "max_rel_l2": 0.30710395599032136,
+          "mean_rel_l2": 0.11460446243984196
+        }
+      },
+      "sample_index": 493,
+      "source": {
+        "x": 42,
+        "z": 4
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "CurveVel-A"
+    },
+    "02FlatFault-B": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-B.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.6476368962226613,
+          "max_rel_l2": 0.6476368962226613,
+          "mean_rel_l2": 0.25000126239231363
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.5745286682219908,
+          "max_rel_l2": 0.5745286682219908,
+          "mean_rel_l2": 0.20068958805534526
+        }
+      },
+      "sample_index": 399,
+      "source": {
+        "x": 62,
+        "z": 4
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "FlatFault-B"
+    },
+    "03FlatFault-A": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-A.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.5477152367449069,
+          "max_rel_l2": 0.5477152367449069,
+          "mean_rel_l2": 0.188156779316148
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.4446676673331496,
+          "max_rel_l2": 0.4446676673331496,
+          "mean_rel_l2": 0.12940801156477397
+        }
+      },
+      "sample_index": 292,
+      "source": {
+        "x": 82,
+        "z": 4
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "FlatFault-A"
+    },
+    "04CurveVel-B": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "grid_shape": [
+        140,
+        140
+      ],
+      "grid_spacing_m": 5.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.9576213065250815,
+          "max_rel_l2": 0.9576213065250815,
+          "mean_rel_l2": 0.3346257836251069
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.814761582497898,
+          "max_rel_l2": 0.814761582497898,
+          "mean_rel_l2": 0.258164031543149
+        }
+      },
+      "sample_index": 486,
+      "source": {
+        "x": 102,
+        "z": 4
+      },
+      "source_amplitude_scale": 4.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "CurveVel-B"
+    }
+  },
+  "70x70": {
+    "01CurveVel-A": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-A.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.3673684941099021,
+          "max_rel_l2": 0.3673684941099021,
+          "mean_rel_l2": 0.1139649753119418
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.3166808524640846,
+          "max_rel_l2": 0.3166808524640846,
+          "mean_rel_l2": 0.0826060270297939
+        }
+      },
+      "sample_index": 493,
+      "source": {
+        "x": 21,
+        "z": 2
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "CurveVel-A"
+    },
+    "02FlatFault-B": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-B.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.6145661583393922,
+          "max_rel_l2": 0.6145661583393922,
+          "mean_rel_l2": 0.24150942254300634
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.5289355945837645,
+          "max_rel_l2": 0.5289355945837645,
+          "mean_rel_l2": 0.18669720211194424
+        }
+      },
+      "sample_index": 399,
+      "source": {
+        "x": 31,
+        "z": 2
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "FlatFault-B"
+    },
+    "03FlatFault-A": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-A.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.5603838110834829,
+          "max_rel_l2": 0.5603838110834829,
+          "mean_rel_l2": 0.17133777997783006
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.4343895036830124,
+          "max_rel_l2": 0.4343895036830124,
+          "mean_rel_l2": 0.1129499557240532
+        }
+      },
+      "sample_index": 292,
+      "source": {
+        "x": 41,
+        "z": 2
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "FlatFault-A"
+    },
+    "04CurveVel-B": {
+      "autoregressive_steps": 45,
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "grid_shape": [
+        70,
+        70
+      ],
+      "grid_spacing_m": 10.0,
+      "history_steps": 5,
+      "methods": {
+        "AFNO": {
+          "final_rel_l2": 0.9494297662620779,
+          "max_rel_l2": 0.9494297662620779,
+          "mean_rel_l2": 0.3328992062937829
+        },
+        "PAFNO": {
+          "final_rel_l2": 0.8046560318331509,
+          "max_rel_l2": 0.8046560318331509,
+          "mean_rel_l2": 0.25602083371435264
+        }
+      },
+      "sample_index": 486,
+      "source": {
+        "x": 51,
+        "z": 2
+      },
+      "source_amplitude_scale": 1.0,
+      "time_end_s": 0.5,
+      "time_start_s": 0.06,
+      "title": "CurveVel-B"
+    }
+  }
+}

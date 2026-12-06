@@ -1,0 +1,966 @@
+{
+  "metadata": {
+    "platform": "Linux-6.6.114.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "python": "3.10.18",
+    "torch": "2.8.0+cu128",
+    "deepwave": "0.0.26",
+    "neuraloperator": "1.0.2",
+    "cpu": "Intel(R) Core(TM) i9-14900KF",
+    "cpu_threads": 8,
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "gpu_memory_bytes": 12820480000,
+    "cuda_runtime": "12.8",
+    "benchmark_dataset": "CurveVel-B.npy",
+    "model_count": 10,
+    "sample_index_range": [
+      0,
+      9
+    ],
+    "repeats": 3,
+    "warmup": 1,
+    "seed": 42,
+    "model_weights": "random_initialization",
+    "neural_input_layout": "(batch, nx, nz, ns, channels)",
+    "pafno_input_layout": "(batch, nx, nz, ns, 6)",
+    "pafno_output_layout": "(batch, nx, nz, ns, 1)",
+    "fno_parameters": 9610162,
+    "pafno_parameters": 9604353,
+    "timing_scope": {
+      "disk_io": "excluded",
+      "model_loading": "excluded",
+      "host_to_device_transfer": "excluded",
+      "fno": "one GPU forward pass producing 50 snapshots for all sources",
+      "pafno": "45 GPU autoregressive operator calls for all sources, initialized from five zero matrices; no numerical-solver initialization",
+      "deepwave": "500 internal 1-ms steps with every tenth wavefield retained on the execution device"
+    },
+    "simulation": {
+      "resolutions": [
+        [
+          100,
+          100
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          400,
+          400
+        ]
+      ],
+      "interpolation": "none at 70x70; bilinear with align_corners=True at larger resolutions",
+      "grid_spacing_m": 10.0,
+      "internal_dt_s": 0.001,
+      "internal_steps": 500,
+      "saved_snapshots": 50,
+      "source_frequency_hz": 20.0,
+      "source_peak_time_s": 0.04,
+      "pml_width": 20,
+      "spatial_accuracy": 4,
+      "pafno_zero_history_steps": 5,
+      "pafno_rollout_steps": 45,
+      "source_xs": [
+        31
+      ],
+      "source_count": 1
+    }
+  },
+  "cases": [
+    {
+      "name": "CurveVel-B-000",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 0,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-001",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 1,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-002",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 2,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-003",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 3,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-004",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 4,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-005",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 5,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-006",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 6,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-007",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 7,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-008",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 8,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    },
+    {
+      "name": "CurveVel-B-009",
+      "suite": "CurveVel-B",
+      "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+      "sample_index": 9,
+      "sources": {
+        "x": [
+          31
+        ],
+        "z": 2
+      }
+    }
+  ],
+  "summary": {
+    "100x100": {
+      "FNO": {
+        "count": 30,
+        "mean_ms": 3.707591733594503,
+        "median_ms": 3.2632664988341276,
+        "std_ms": 1.1566532208557851,
+        "q25_ms": 2.895381750931847,
+        "q75_ms": 4.250404001140851,
+        "min_ms": 2.292511002451647,
+        "max_ms": 6.893776000651997,
+        "throughput_models_per_s": 306.4414139504915,
+        "speedup_vs_deepwave_cpu": 15.406368900624082
+      },
+      "PAFNO": {
+        "count": 30,
+        "mean_ms": 104.61024826751479,
+        "median_ms": 104.29646400370984,
+        "std_ms": 3.8742493464599215,
+        "q25_ms": 101.68729000179155,
+        "q75_ms": 106.31464799735113,
+        "min_ms": 98.15647300274577,
+        "max_ms": 115.45490699791117,
+        "throughput_models_per_s": 9.588052764324107,
+        "speedup_vs_deepwave_cpu": 0.4820401917010172
+      },
+      "Deepwave GPU": {
+        "count": 30,
+        "mean_ms": 32.762348866526736,
+        "median_ms": 32.34381799848052,
+        "std_ms": 3.290624076006281,
+        "q25_ms": 30.510028747812612,
+        "q75_ms": 35.80789999796252,
+        "min_ms": 25.97764300298877,
+        "max_ms": 39.279785996768624,
+        "throughput_models_per_s": 30.91780939550733,
+        "speedup_vs_deepwave_cpu": 1.5543955727319643
+      },
+      "Deepwave CPU": {
+        "count": 30,
+        "mean_ms": 54.56839666561185,
+        "median_ms": 50.275087502086535,
+        "std_ms": 18.8357315226941,
+        "q25_ms": 40.05051600324805,
+        "q75_ms": 59.07057949843875,
+        "min_ms": 33.8627719975193,
+        "max_ms": 99.64325799955986,
+        "throughput_models_per_s": 19.890567071782773,
+        "speedup_vs_deepwave_cpu": 1.0
+      }
+    },
+    "200x200": {
+      "FNO": {
+        "count": 30,
+        "mean_ms": 4.924819966496822,
+        "median_ms": 4.854159502428956,
+        "std_ms": 0.4186091088462494,
+        "q25_ms": 4.560119001325802,
+        "q75_ms": 5.313454748829827,
+        "min_ms": 4.387294000480324,
+        "max_ms": 5.742510998970829,
+        "throughput_models_per_s": 206.00888773836405,
+        "speedup_vs_deepwave_cpu": 27.32642694070446
+      },
+      "PAFNO": {
+        "count": 30,
+        "mean_ms": 221.90661483303606,
+        "median_ms": 222.01371349729015,
+        "std_ms": 2.2460682227817546,
+        "q25_ms": 220.35689550284587,
+        "q75_ms": 222.93098675072542,
+        "min_ms": 218.21293699758826,
+        "max_ms": 226.20142500090878,
+        "throughput_models_per_s": 4.504226267140952,
+        "speedup_vs_deepwave_cpu": 0.5974713584675492
+      },
+      "Deepwave GPU": {
+        "count": 30,
+        "mean_ms": 33.174294066460185,
+        "median_ms": 31.97648849891266,
+        "std_ms": 4.174365220762012,
+        "q25_ms": 30.468921750070876,
+        "q75_ms": 35.0489300017216,
+        "min_ms": 27.161268997588195,
+        "max_ms": 42.7217530013877,
+        "throughput_models_per_s": 31.272977332517435,
+        "speedup_vs_deepwave_cpu": 4.148261464236818
+      },
+      "Deepwave CPU": {
+        "count": 30,
+        "mean_ms": 154.76838709995113,
+        "median_ms": 132.6468350016512,
+        "std_ms": 60.68084530887356,
+        "q25_ms": 116.92559524817625,
+        "q75_ms": 145.37715750338975,
+        "min_ms": 101.7995969959884,
+        "max_ms": 293.1697910025832,
+        "throughput_models_per_s": 7.538815381366256,
+        "speedup_vs_deepwave_cpu": 1.0
+      }
+    },
+    "300x300": {
+      "FNO": {
+        "count": 30,
+        "mean_ms": 16.759824232576648,
+        "median_ms": 16.768129000411136,
+        "std_ms": 0.5699721392263456,
+        "q25_ms": 16.419591496742214,
+        "q75_ms": 17.19410574878566,
+        "min_ms": 15.646748994186055,
+        "max_ms": 17.776895001588855,
+        "throughput_models_per_s": 59.636945778236864,
+        "speedup_vs_deepwave_cpu": 9.766251142164524
+      },
+      "PAFNO": {
+        "count": 30,
+        "mean_ms": 733.3680971673554,
+        "median_ms": 734.1545634953945,
+        "std_ms": 13.921224229533697,
+        "q25_ms": 722.9560220057465,
+        "q75_ms": 741.3295457463391,
+        "min_ms": 709.7943020053208,
+        "max_ms": 762.9141739962506,
+        "throughput_models_per_s": 1.3621109909592943,
+        "speedup_vs_deepwave_cpu": 0.22306169183576102
+      },
+      "Deepwave GPU": {
+        "count": 30,
+        "mean_ms": 33.201417666956935,
+        "median_ms": 31.866788998740958,
+        "std_ms": 4.031257716574164,
+        "q25_ms": 29.799385250953492,
+        "q75_ms": 36.303771998063894,
+        "min_ms": 28.288005996728316,
+        "max_ms": 42.78916199837113,
+        "throughput_models_per_s": 31.38063267182362,
+        "speedup_vs_deepwave_cpu": 5.138947604940601
+      },
+      "Deepwave CPU": {
+        "count": 30,
+        "mean_ms": 184.37214833393227,
+        "median_ms": 163.76175900222734,
+        "std_ms": 53.22630589780987,
+        "q25_ms": 152.65260650448909,
+        "q75_ms": 178.05947875058337,
+        "min_ms": 135.76648399612168,
+        "max_ms": 300.0766190016293,
+        "throughput_models_per_s": 6.106431721867368,
+        "speedup_vs_deepwave_cpu": 1.0
+      }
+    },
+    "400x400": {
+      "FNO": {
+        "count": 30,
+        "mean_ms": 32.39512040042124,
+        "median_ms": 32.30569749939605,
+        "std_ms": 1.0059902802879288,
+        "q25_ms": 31.667817253037356,
+        "q75_ms": 33.114082498286734,
+        "min_ms": 30.390856001758948,
+        "max_ms": 34.27438500511926,
+        "throughput_models_per_s": 30.954292196250986,
+        "speedup_vs_deepwave_cpu": 6.002721486102254
+      },
+      "PAFNO": {
+        "count": 30,
+        "mean_ms": 1444.7979158670933,
+        "median_ms": 1445.0534299976425,
+        "std_ms": 32.59057971935858,
+        "q25_ms": 1426.688669502255,
+        "q75_ms": 1460.6176967517968,
+        "min_ms": 1373.3376400050474,
+        "max_ms": 1532.7901099954033,
+        "throughput_models_per_s": 0.6920159346645275,
+        "speedup_vs_deepwave_cpu": 0.13419718639985573
+      },
+      "Deepwave GPU": {
+        "count": 30,
+        "mean_ms": 34.05970116679479,
+        "median_ms": 32.63377750045038,
+        "std_ms": 4.558019700743789,
+        "q25_ms": 31.265525251001236,
+        "q75_ms": 34.81148475475493,
+        "min_ms": 28.111768995586317,
+        "max_ms": 45.480724998924416,
+        "throughput_models_per_s": 30.643096711258725,
+        "speedup_vs_deepwave_cpu": 5.942373802740678
+      },
+      "Deepwave CPU": {
+        "count": 30,
+        "mean_ms": 218.95021926684421,
+        "median_ms": 193.9221045031445,
+        "std_ms": 61.32949599954685,
+        "q25_ms": 182.7646637466387,
+        "q75_ms": 217.3552207514149,
+        "min_ms": 158.59249400091358,
+        "max_ms": 359.6903320067213,
+        "throughput_models_per_s": 5.156709713738614,
+        "speedup_vs_deepwave_cpu": 1.0
+      }
+    }
+  },
+  "per_case": {
+    "100x100": {
+      "CurveVel-B-000": {
+        "median_ms": {
+          "FNO": 3.3357069987687282,
+          "PAFNO": 105.78189400257543,
+          "Deepwave GPU": 32.36060900235316,
+          "Deepwave CPU": 38.35337700002128
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 11.497825502712987,
+          "PAFNO": 0.36257033740658406,
+          "Deepwave GPU": 1.1851871204658835,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-001": {
+        "median_ms": {
+          "FNO": 3.2271909949486144,
+          "PAFNO": 102.23893800139194,
+          "Deepwave GPU": 30.122939999273513,
+          "Deepwave CPU": 50.29571000341093
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 15.584980895812079,
+          "PAFNO": 0.4919428056141015,
+          "Deepwave GPU": 1.6696813128009396,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-002": {
+        "median_ms": {
+          "FNO": 3.3422269989387132,
+          "PAFNO": 104.44861600262811,
+          "Deepwave GPU": 31.204079001327045,
+          "Deepwave CPU": 59.34200799674727
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 17.755229676377656,
+          "PAFNO": 0.5681454696848651,
+          "Deepwave GPU": 1.9017388077444484,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-003": {
+        "median_ms": {
+          "FNO": 3.271542998845689,
+          "PAFNO": 103.79423899576068,
+          "Deepwave GPU": 31.955026999639813,
+          "Deepwave CPU": 56.25970300025074
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 17.196687624188666,
+          "PAFNO": 0.5420310755643055,
+          "Deepwave GPU": 1.7605900630559592,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-004": {
+        "median_ms": {
+          "FNO": 2.9203410012996756,
+          "PAFNO": 107.4213640022208,
+          "Deepwave GPU": 35.61640399857424,
+          "Deepwave CPU": 48.61422700196272
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 16.646763847210764,
+          "PAFNO": 0.45255641141326114,
+          "Deepwave GPU": 1.3649392286742028,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-005": {
+        "median_ms": {
+          "FNO": 3.8719869990018196,
+          "PAFNO": 101.18240899464581,
+          "Deepwave GPU": 29.43104400037555,
+          "Deepwave CPU": 39.392236998537555
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 10.173649087327176,
+          "PAFNO": 0.3893190267946876,
+          "Deepwave GPU": 1.338458703606807,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-006": {
+        "median_ms": {
+          "FNO": 3.20550399919739,
+          "PAFNO": 104.1213870048523,
+          "Deepwave GPU": 36.14481799741043,
+          "Deepwave CPU": 98.65491600066889
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 30.776725290428775,
+          "PAFNO": 0.9474990570003773,
+          "Deepwave GPU": 2.729434576423568,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-007": {
+        "median_ms": {
+          "FNO": 3.0589090019930154,
+          "PAFNO": 101.25135300040711,
+          "Deepwave GPU": 31.83899699797621,
+          "Deepwave CPU": 37.59896999690682
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 12.291627496080928,
+          "PAFNO": 0.3713428895785288,
+          "Deepwave GPU": 1.1809093734735654,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-008": {
+        "median_ms": {
+          "FNO": 3.254989998822566,
+          "PAFNO": 106.42273799749091,
+          "Deepwave GPU": 38.90881699771853,
+          "Deepwave CPU": 77.44551799987676
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 23.792858972805224,
+          "PAFNO": 0.7277158947151187,
+          "Deepwave GPU": 1.990436203815137,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-009": {
+        "median_ms": {
+          "FNO": 3.846537001663819,
+          "PAFNO": 105.22344499622704,
+          "Deepwave GPU": 31.138325000938494,
+          "Deepwave CPU": 42.41785500198603
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 11.027543731839364,
+          "PAFNO": 0.4031217092683763,
+          "Deepwave GPU": 1.3622394589531575,
+          "Deepwave CPU": 1.0
+        }
+      }
+    },
+    "200x200": {
+      "CurveVel-B-000": {
+        "median_ms": {
+          "FNO": 5.277807998936623,
+          "PAFNO": 225.14987199974712,
+          "Deepwave GPU": 31.297904999519233,
+          "Deepwave CPU": 116.18965100205969
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 22.014755183490887,
+          "PAFNO": 0.5160547060057409,
+          "Deepwave GPU": 3.712377905289331,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-001": {
+        "median_ms": {
+          "FNO": 4.918334998365026,
+          "PAFNO": 218.76744899782352,
+          "Deepwave GPU": 31.055293999088462,
+          "Deepwave CPU": 135.19970099878265
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 27.488916684960724,
+          "PAFNO": 0.618006479566015,
+          "Deepwave GPU": 4.353515410375797,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-002": {
+        "median_ms": {
+          "FNO": 4.688078995968681,
+          "PAFNO": 219.4873970001936,
+          "Deepwave GPU": 30.496130995743442,
+          "Deepwave CPU": 145.7018390065059
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 31.079220109515255,
+          "PAFNO": 0.6638278142520292,
+          "Deepwave GPU": 4.777715541254808,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-003": {
+        "median_ms": {
+          "FNO": 4.861014000198338,
+          "PAFNO": 218.43367000110447,
+          "Deepwave GPU": 31.112712000322063,
+          "Deepwave CPU": 138.87040500412695
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 28.568196882062217,
+          "PAFNO": 0.6357554904581549,
+          "Deepwave GPU": 4.463461912374898,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-004": {
+        "median_ms": {
+          "FNO": 5.398738001531456,
+          "PAFNO": 222.0185229962226,
+          "Deepwave GPU": 32.70551199966576,
+          "Deepwave CPU": 109.3223189964192
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 20.249606290471554,
+          "PAFNO": 0.492401793873204,
+          "Deepwave GPU": 3.3426267412519466,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-005": {
+        "median_ms": {
+          "FNO": 5.04203300079098,
+          "PAFNO": 222.14751900173724,
+          "Deepwave GPU": 31.493377005972434,
+          "Deepwave CPU": 118.03169899940258
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 23.40954511422002,
+          "PAFNO": 0.5313212568378022,
+          "Deepwave GPU": 3.747826058063539,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-006": {
+        "median_ms": {
+          "FNO": 4.8473050046595745,
+          "PAFNO": 222.0089039983577,
+          "Deepwave GPU": 41.72535299585434,
+          "Deepwave CPU": 289.31745899899397
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 59.6862501371136,
+          "PAFNO": 1.3031795292369632,
+          "Deepwave GPU": 6.933852879033507,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-007": {
+        "median_ms": {
+          "FNO": 4.763532997458242,
+          "PAFNO": 222.08988899365067,
+          "Deepwave GPU": 33.7216059997445,
+          "Deepwave CPU": 127.28066399722593
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 26.7198031513881,
+          "PAFNO": 0.5731042713109049,
+          "Deepwave GPU": 3.774454395742312,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-008": {
+        "median_ms": {
+          "FNO": 5.325336998794228,
+          "PAFNO": 224.5913520018803,
+          "Deepwave GPU": 38.56459899543552,
+          "Deepwave CPU": 245.29971100128023
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 46.06275829244636,
+          "PAFNO": 1.092204614357665,
+          "Deepwave GPU": 6.3607483907796825,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-009": {
+        "median_ms": {
+          "FNO": 4.577330000756774,
+          "PAFNO": 222.88802300317911,
+          "Deepwave GPU": 29.540994997660164,
+          "Deepwave CPU": 116.89675499656005
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 25.538196935163818,
+          "PAFNO": 0.5244640489044704,
+          "Deepwave GPU": 3.9571028330568763,
+          "Deepwave CPU": 1.0
+        }
+      }
+    },
+    "300x300": {
+      "CurveVel-B-000": {
+        "median_ms": {
+          "FNO": 16.692712997610215,
+          "PAFNO": 737.4097190040629,
+          "Deepwave GPU": 30.906963998859283,
+          "Deepwave CPU": 162.94610100158025
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.76151096738488,
+          "PAFNO": 0.22097091589958073,
+          "Deepwave GPU": 5.2721484066695865,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-001": {
+        "median_ms": {
+          "FNO": 16.7823439987842,
+          "PAFNO": 737.0857880014228,
+          "Deepwave GPU": 33.59586500300793,
+          "Deepwave CPU": 177.8187189993332
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 10.595583013446472,
+          "PAFNO": 0.2412456214648789,
+          "Deepwave GPU": 5.292875149468919,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-002": {
+        "median_ms": {
+          "FNO": 16.71929599979194,
+          "PAFNO": 713.4542270068778,
+          "Deepwave GPU": 28.65800400468288,
+          "Deepwave CPU": 155.23552700324217
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.284812411071254,
+          "PAFNO": 0.21758302232575558,
+          "Deepwave GPU": 5.41682969190303,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-003": {
+        "median_ms": {
+          "FNO": 15.936418996716384,
+          "PAFNO": 737.4880450006458,
+          "Deepwave GPU": 29.68303100351477,
+          "Deepwave CPU": 168.94645600405056
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 10.601281005404106,
+          "PAFNO": 0.22908365382913104,
+          "Deepwave GPU": 5.691684787313182,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-004": {
+        "median_ms": {
+          "FNO": 16.753914002038073,
+          "PAFNO": 710.9445050009526,
+          "Deepwave GPU": 28.97769000264816,
+          "Deepwave CPU": 140.4573590043583
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 8.383554970335409,
+          "PAFNO": 0.19756444844337054,
+          "Deepwave GPU": 4.847086120098684,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-005": {
+        "median_ms": {
+          "FNO": 16.553116001887247,
+          "PAFNO": 729.3678900023224,
+          "Deepwave GPU": 32.127334001415875,
+          "Deepwave CPU": 149.1753959999187
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.011922346397558,
+          "PAFNO": 0.20452695826716982,
+          "Deepwave GPU": 4.643254743557135,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-006": {
+        "median_ms": {
+          "FNO": 17.068342000129633,
+          "PAFNO": 745.4322519988636,
+          "Deepwave GPU": 39.34705899882829,
+          "Deepwave CPU": 280.12638200016227
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 16.412044122272377,
+          "PAFNO": 0.37579053126425405,
+          "Deepwave GPU": 7.119372810265289,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-007": {
+        "median_ms": {
+          "FNO": 17.21400899987202,
+          "PAFNO": 740.9189979953226,
+          "Deepwave GPU": 30.9919350038399,
+          "Deepwave CPU": 164.57741700287443
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.560667535615787,
+          "PAFNO": 0.2221260589189446,
+          "Deepwave GPU": 5.310330477347842,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-008": {
+        "median_ms": {
+          "FNO": 17.263175002881326,
+          "PAFNO": 742.989509999461,
+          "Deepwave GPU": 39.65368599892827,
+          "Deepwave CPU": 282.7780059960787
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 16.380417040832953,
+          "PAFNO": 0.3805948834947668,
+          "Deepwave GPU": 7.131190931499318,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-009": {
+        "median_ms": {
+          "FNO": 16.529578999325167,
+          "PAFNO": 735.748594001052,
+          "Deepwave GPU": 34.589513001265004,
+          "Deepwave CPU": 155.9970539965434
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.437448709547418,
+          "PAFNO": 0.2120249433957061,
+          "Deepwave GPU": 4.509952308112528,
+          "Deepwave CPU": 1.0
+        }
+      }
+    },
+    "400x400": {
+      "CurveVel-B-000": {
+        "median_ms": {
+          "FNO": 32.090133005112875,
+          "PAFNO": 1444.5237209947663,
+          "Deepwave GPU": 31.204455000988673,
+          "Deepwave CPU": 194.67386699398048
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 6.0664711786318675,
+          "PAFNO": 0.13476681910070606,
+          "Deepwave GPU": 6.238656210717748,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-001": {
+        "median_ms": {
+          "FNO": 31.64572700188728,
+          "PAFNO": 1428.3304390046396,
+          "Deepwave GPU": 34.26317700359505,
+          "Deepwave CPU": 193.5112270002719
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 6.114924362102072,
+          "PAFNO": 0.13548071350710977,
+          "Deepwave GPU": 5.647789957713724,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-002": {
+        "median_ms": {
+          "FNO": 32.053769995400216,
+          "PAFNO": 1424.092590001237,
+          "Deepwave GPU": 30.106722995697055,
+          "Deepwave CPU": 175.4465989943128
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 5.473509013744398,
+          "PAFNO": 0.12319887079404043,
+          "Deepwave GPU": 5.827489063468919,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-003": {
+        "median_ms": {
+          "FNO": 30.8698290027678,
+          "PAFNO": 1380.2287469952716,
+          "Deepwave GPU": 32.67072700691642,
+          "Deepwave CPU": 169.61792000074638
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 5.494618061717749,
+          "PAFNO": 0.12289116595347035,
+          "Deepwave GPU": 5.191739992955716,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-004": {
+        "median_ms": {
+          "FNO": 33.03956700256094,
+          "PAFNO": 1498.3084650011733,
+          "Deepwave GPU": 32.072403002530336,
+          "Deepwave CPU": 185.93287600378972
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 5.627582104492404,
+          "PAFNO": 0.12409519157568406,
+          "Deepwave GPU": 5.797285472782336,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-005": {
+        "median_ms": {
+          "FNO": 31.734088006487582,
+          "PAFNO": 1450.5909369981964,
+          "Deepwave GPU": 31.68843399907928,
+          "Deepwave CPU": 191.6435419989284
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 6.039043629038579,
+          "PAFNO": 0.13211411784738505,
+          "Deepwave GPU": 6.047744170775264,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-006": {
+        "median_ms": {
+          "FNO": 33.46137699554674,
+          "PAFNO": 1461.525837003137,
+          "Deepwave GPU": 41.44376299518626,
+          "Deepwave CPU": 306.28848200285574
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 9.15349305689418,
+          "PAFNO": 0.20956761368714574,
+          "Deepwave GPU": 7.3904602253041425,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-007": {
+        "median_ms": {
+          "FNO": 32.409762003226206,
+          "PAFNO": 1447.6480220037047,
+          "Deepwave GPU": 32.22448399901623,
+          "Deepwave CPU": 205.3832639940083
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 6.337080289992984,
+          "PAFNO": 0.1418737572063513,
+          "Deepwave GPU": 6.37351598865876,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-008": {
+        "median_ms": {
+          "FNO": 33.138920996862,
+          "PAFNO": 1437.1481889975257,
+          "Deepwave GPU": 40.07565500069177,
+          "Deepwave CPU": 356.00620599871036
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 10.742842412775643,
+          "PAFNO": 0.2477171169432711,
+          "Deepwave GPU": 8.883353397282344,
+          "Deepwave CPU": 1.0
+        }
+      },
+      "CurveVel-B-009": {
+        "median_ms": {
+          "FNO": 32.60769600456115,
+          "PAFNO": 1479.9284609980532,
+          "Deepwave GPU": 32.91893799905665,
+          "Deepwave CPU": 200.7479730018531
+        },
+        "speedup_vs_deepwave_cpu": {
+          "FNO": 6.156459903630497,
+          "PAFNO": 0.13564707909358678,
+          "Deepwave GPU": 6.0982518028864074,
+          "Deepwave CPU": 1.0
+        }
+      }
+    }
+  }
+}

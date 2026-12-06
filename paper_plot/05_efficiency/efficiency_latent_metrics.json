@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "model_weights": "random_initialization",
+    "model_count": 10,
+    "source_xs": [
+      21,
+      31,
+      41,
+      51
+    ],
+    "source_count": 4,
+    "frames": 60,
+    "history_frames": 5,
+    "prediction_frames": 55,
+    "latent_channels": 8,
+    "latent_spatial_size": [
+      16,
+      16
+    ],
+    "amp": true,
+    "seed": 42
+  },
+  "summary": {
+    "LOLA latent": {
+      "mean_ms": 1285.396534599325,
+      "median_ms": 1311.5640744945267,
+      "throughput_models_per_s": 0.777970045104963,
+      "speedup_vs_deepwave_cpu": 0.20348904942918075
+    },
+    "PAFNO": {
+      "mean_ms": 683.8583258669436,
+      "median_ms": 684.4967715005623,
+      "throughput_models_per_s": 1.4622911825081255,
+      "speedup_vs_deepwave_cpu": 0.3824829048232886
+    },
+    "Deepwave GPU": {
+      "mean_ms": 910.9546612977283,
+      "median_ms": 943.3543490013108,
+      "throughput_models_per_s": 1.097749473695452,
+      "speedup_vs_deepwave_cpu": 0.2871318739316406
+    },
+    "Deepwave CPU": {
+      "mean_ms": 261.56411896517966,
+      "median_ms": 202.385176482494,
+      "throughput_models_per_s": 3.823154352960482,
+      "speedup_vs_deepwave_cpu": 1.0
+    }
+  }
+}

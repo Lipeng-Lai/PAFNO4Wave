@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "model_weights": "random_initialization",
+    "model_count": 10,
+    "source_xs": [
+      21,
+      31,
+      41,
+      51
+    ],
+    "source_count": 4,
+    "deepwave_source_mode": "serial_one_scalar_call_per_source",
+    "frames": 60,
+    "history_frames": 5,
+    "prediction_frames": 55,
+    "latent_channels": 8,
+    "latent_spatial_size": [
+      16,
+      16
+    ],
+    "amp": true,
+    "seed": 42,
+    "warmup_per_method_per_model": 3,
+    "repeats_per_model": 5,
+    "measurements_per_method": 50,
+    "cpu_threads": 2,
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8",
+    "resolution": [
+      128,
+      128
+    ],
+    "data_root": "/home/llp/data/forward/PAFNO4Wave/dataset/openfwi_dataset/openfwi_dataset_128",
+    "precision": {
+      "LOLA latent": "bfloat16 autocast",
+      "PAFNO": "float32",
+      "Deepwave": "float32"
+    },
+    "timing_scope": {
+      "LOLA latent": "Encode five dataset history frames, encode velocity, 55 latent steps, decode all 55 predicted frames",
+      "PAFNO": "Four-source joint input, five zero history frames, 55 full-grid steps",
+      "Deepwave": "Four serial deepwave.scalar calls, one per source, each with 720 internal steps and 60 saved frames"
+    },
+    "gpu_monitor": "gpu_monitor.csv",
+    "gpu_monitor_summary": {
+      "samples": 108,
+      "gpu_utilization_percent_mean": 43.27777777777778,
+      "gpu_utilization_percent_max": 98.0,
+      "memory_used_mib_max": 4070.0
+    }
+  },
+  "summary": {
+    "LOLA latent": {
+      "mean_ms": 288.9196141407592,
+      "median_ms": 284.31603200442623,
+      "throughput_models_per_s": 3.4611703430865317,
+      "speedup_vs_deepwave_cpu": 1.5537014661177262,
+      "count": 50,
+      "std_ms": 13.838041485217074,
+      "min_ms": 270.57019801577553,
+      "max_ms": 335.4247020033654
+    },
+    "PAFNO": {
+      "mean_ms": 403.9776602195343,
+      "median_ms": 403.9216345117893,
+      "throughput_models_per_s": 2.4753844048123064,
+      "speedup_vs_deepwave_cpu": 1.1111872568317802,
+      "count": 50,
+      "std_ms": 1.559855839529688,
+      "min_ms": 400.1174849981908,
+      "max_ms": 407.05271100159734
+    },
+    "Deepwave GPU": {
+      "mean_ms": 126.76903807965573,
+      "median_ms": 114.30312451557256,
+      "throughput_models_per_s": 7.888361504894017,
+      "speedup_vs_deepwave_cpu": 3.5410446815775383,
+      "count": 50,
+      "std_ms": 18.973183853710495,
+      "min_ms": 105.60403298586607,
+      "max_ms": 154.89469599560834
+    },
+    "Deepwave CPU": {
+      "mean_ms": 448.8948280806653,
+      "median_ms": 339.17541449773125,
+      "throughput_models_per_s": 2.2276932979506334,
+      "speedup_vs_deepwave_cpu": 1.0,
+      "count": 50,
+      "std_ms": 184.93692150349838,
+      "min_ms": 226.4672079763841,
+      "max_ms": 743.7917609931901
+    }
+  },
+  "comparison": {
+    "deepwave_gpu_speedup_vs_cpu": 3.5410446815775383,
+    "latent_speedup_vs_pafno": 1.39823549682134
+  }
+}

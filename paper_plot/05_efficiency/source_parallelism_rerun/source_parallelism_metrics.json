@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "model_weights": "random_initialization",
+    "model_count": 10,
+    "source_count": 4,
+    "history_frames": 4,
+    "prediction_chunk": 2,
+    "resolution": [
+      128,
+      128
+    ],
+    "warmup_per_method_per_model": 3,
+    "repeats_per_model": 5,
+    "lola_precision": "bfloat16 autocast",
+    "pafno_precision": "float32",
+    "gpu": "NVIDIA GeForce RTX 5070"
+  },
+  "summary": {
+    "LOLA joint": {
+      "count": 50,
+      "mean_ms": 116.85238827893045,
+      "median_ms": 116.00196399376728,
+      "std_ms": 4.192502958019681,
+      "throughput_models_per_s": 8.557805404994953,
+      "serial_over_joint": 3.6048004231785025
+    },
+    "LOLA serial": {
+      "count": 50,
+      "mean_ms": 421.22953871730715,
+      "median_ms": 416.8720425077481,
+      "std_ms": 14.450066300463588,
+      "throughput_models_per_s": 2.374002552254802
+    },
+    "PAFNO joint": {
+      "count": 50,
+      "mean_ms": 221.1958574433811,
+      "median_ms": 215.6373535108287,
+      "std_ms": 9.808815213704035,
+      "throughput_models_per_s": 4.520880325509564,
+      "serial_over_joint": 1.1313974200622405
+    },
+    "PAFNO serial": {
+      "count": 50,
+      "mean_ms": 250.2604224398965,
+      "median_ms": 246.34663050528616,
+      "std_ms": 10.866946654536351,
+      "throughput_models_per_s": 3.9958375769151586
+    }
+  }
+}

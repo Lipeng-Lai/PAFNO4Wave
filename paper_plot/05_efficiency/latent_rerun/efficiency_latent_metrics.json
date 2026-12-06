@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "model_weights": "random_initialization",
+    "model_count": 10,
+    "source_xs": [
+      21,
+      31,
+      41,
+      51
+    ],
+    "source_count": 4,
+    "frames": 60,
+    "history_frames": 5,
+    "prediction_frames": 55,
+    "latent_channels": 8,
+    "latent_spatial_size": [
+      16,
+      16
+    ],
+    "amp": true,
+    "seed": 42,
+    "warmup_per_method_per_model": 3,
+    "repeats_per_model": 5,
+    "measurements_per_method": 50,
+    "cpu_threads": 2,
+    "gpu": "NVIDIA GeForce RTX 5070",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8",
+    "resolution": [
+      128,
+      128
+    ],
+    "data_root": "/home/llp/data/forward/PAFNO4Wave/dataset/openfwi_dataset/openfwi_dataset_128",
+    "gpu_utilization_before_benchmark_percent": 3,
+    "precision": {
+      "LOLA latent": "bfloat16 autocast",
+      "PAFNO": "float32",
+      "Deepwave": "float32"
+    },
+    "timing_scope": {
+      "LOLA latent": "Encode five dataset history frames, encode velocity, 55 latent steps, decode all 55 predicted frames",
+      "PAFNO": "Five zero history frames, 55 full-grid steps",
+      "Deepwave": "Full 720 internal steps and 60 saved frames; CFL subdivision enabled"
+    },
+    "gpu_monitor": "gpu_monitor.csv"
+  },
+  "summary": {
+    "LOLA latent": {
+      "mean_ms": 290.5155361199286,
+      "median_ms": 290.0827389967162,
+      "throughput_models_per_s": 3.4421567030659146,
+      "speedup_vs_deepwave_cpu": 0.8887581038490202,
+      "count": 50,
+      "std_ms": 4.974206712986674,
+      "min_ms": 278.4262470086105,
+      "max_ms": 302.5492010056041
+    },
+    "PAFNO": {
+      "mean_ms": 415.37580982025247,
+      "median_ms": 414.7494579956401,
+      "throughput_models_per_s": 2.4074584421098923,
+      "speedup_vs_deepwave_cpu": 0.6216010439615165,
+      "count": 50,
+      "std_ms": 2.584648566268377,
+      "min_ms": 408.9777790068183,
+      "max_ms": 421.172848000424
+    },
+    "Deepwave GPU": {
+      "mean_ms": 32.79373366036452,
+      "median_ms": 30.099384995992295,
+      "throughput_models_per_s": 30.49363059286627,
+      "speedup_vs_deepwave_cpu": 7.873395560710279,
+      "count": 50,
+      "std_ms": 4.893362852664602,
+      "min_ms": 27.37592498306185,
+      "max_ms": 42.32095001498237
+    },
+    "Deepwave CPU": {
+      "mean_ms": 258.1980370206293,
+      "median_ms": 196.9027345039649,
+      "throughput_models_per_s": 3.872996137147638,
+      "speedup_vs_deepwave_cpu": 1.0,
+      "count": 50,
+      "std_ms": 105.42002337879741,
+      "min_ms": 129.5527349866461,
+      "max_ms": 442.28761302656494
+    }
+  },
+  "comparison": {
+    "latent_speedup_vs_pafno": 1.4297886280642147
+  }
+}

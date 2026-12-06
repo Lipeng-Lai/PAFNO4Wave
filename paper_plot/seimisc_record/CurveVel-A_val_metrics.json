@@ -1,0 +1,40 @@
+{
+  "case": "CurveVel_A_169",
+  "split": "validation",
+  "source_x": 31,
+  "source_z": 2,
+  "receiver_z": 0,
+  "frame_index": 25,
+  "methods": {
+    "FNO": {
+      "snapshot_t026_rel_l2": 0.3299716114997864,
+      "snapshot_t026_rmse": 0.3488015830516815,
+      "rollout_45_rel_l2": 0.33648911118507385,
+      "rollout_45_rmse": 0.289756715297699,
+      "record_45_rel_l2": 0.14425085484981537,
+      "record_45_rmse": 0.18488028645515442,
+      "record_45_pearson": 0.9895434489038627,
+      "record_45_max_abs_res": 2.659752607345581
+    },
+    "AFNO": {
+      "snapshot_t026_rel_l2": 0.114232137799263,
+      "snapshot_t026_rmse": 0.12075082957744598,
+      "rollout_45_rel_l2": 0.09022058546543121,
+      "rollout_45_rmse": 0.077690489590168,
+      "record_45_rel_l2": 0.06272698193788528,
+      "record_45_rmse": 0.08039455860853195,
+      "record_45_pearson": 0.9980570555081488,
+      "record_45_max_abs_res": 0.40328478813171387
+    },
+    "PAFNO": {
+      "snapshot_t026_rel_l2": 0.05548269301652908,
+      "snapshot_t026_rmse": 0.058648835867643356,
+      "rollout_45_rel_l2": 0.05169162526726723,
+      "rollout_45_rmse": 0.0445125438272953,
+      "record_45_rel_l2": 0.046105120331048965,
+      "record_45_rmse": 0.05909100919961929,
+      "record_45_pearson": 0.9989360356747813,
+      "record_45_max_abs_res": 0.3312471807003021
+    }
+  }
+}

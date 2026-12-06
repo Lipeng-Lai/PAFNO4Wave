@@ -1,0 +1,178 @@
+{
+  "01CurveVel-A": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-A.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.11374399065971375,
+        "rmse": 0.11498843133449554
+      },
+      "FNO": {
+        "rel_l2": 1.1257106065750122,
+        "rmse": 1.1380267143249512
+      },
+      "PAFNO": {
+        "rel_l2": 0.08801796287298203,
+        "rmse": 0.08898095786571503
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/01CurveVel-A_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/01CurveVel-A_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "70x70 to 140x140 bilinear interpolation",
+    "sample_index": 493,
+    "source": {
+      "x": 42,
+      "z": 4
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 21,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "02FlatFault-B": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-B.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.10003329813480377,
+        "rmse": 0.11899591982364655
+      },
+      "FNO": {
+        "rel_l2": 1.0300817489624023,
+        "rmse": 1.2253471612930298
+      },
+      "PAFNO": {
+        "rel_l2": 0.06426168978214264,
+        "rmse": 0.07644332945346832
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/02FlatFault-B_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/02FlatFault-B_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "70x70 to 140x140 bilinear interpolation",
+    "sample_index": 399,
+    "source": {
+      "x": 62,
+      "z": 4
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 31,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "03FlatFault-A": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/FlatFault-A.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.09203139692544937,
+        "rmse": 0.12304219603538513
+      },
+      "FNO": {
+        "rel_l2": 1.1330089569091797,
+        "rmse": 1.5147862434387207
+      },
+      "PAFNO": {
+        "rel_l2": 0.05663745850324631,
+        "rmse": 0.07572194188833237
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/03FlatFault-A_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/03FlatFault-A_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "70x70 to 140x140 bilinear interpolation",
+    "sample_index": 292,
+    "source": {
+      "x": 82,
+      "z": 4
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 41,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "04CurveVel-B": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/CurveVel-B.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.16889998316764832,
+        "rmse": 0.19704604148864746
+      },
+      "FNO": {
+        "rel_l2": 1.1219755411148071,
+        "rmse": 1.3089450597763062
+      },
+      "PAFNO": {
+        "rel_l2": 0.06479446589946747,
+        "rmse": 0.07559201866388321
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/04CurveVel-B_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/02_openfwi/04CurveVel-B_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "70x70 to 140x140 bilinear interpolation",
+    "sample_index": 486,
+    "source": {
+      "x": 102,
+      "z": 4
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 51,
+      "z": 2
+    },
+    "time_s": 0.26
+  }
+}

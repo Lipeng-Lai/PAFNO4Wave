@@ -1,0 +1,174 @@
+{
+  "01Marmousi": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Marmousi_vel_140x140.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.121023990213871,
+        "rmse": 0.1400686651468277
+      },
+      "FNO": {
+        "rel_l2": 1.016446828842163,
+        "rmse": 1.176397681236267
+      },
+      "PAFNO": {
+        "rel_l2": 0.0926281288266182,
+        "rmse": 0.10720434784889221
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/01Marmousi_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/01Marmousi_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "prepared velocity model bundled with PAFNO4Wave",
+    "source": {
+      "x": 50,
+      "z": 4
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 25,
+      "z": 2
+    },
+    "time_s": 0.26
+  },
+  "02SEGEAGE-Salt": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/SEGEAGE_vel_140x140.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.32682138681411743,
+        "rmse": 0.2405184656381607
+      },
+      "FNO": {
+        "rel_l2": 1.1936229467391968,
+        "rmse": 0.8784259557723999
+      },
+      "PAFNO": {
+        "rel_l2": 0.2547224760055542,
+        "rmse": 0.1874585747718811
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/02SEGEAGE-Salt_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/02SEGEAGE-Salt_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "prepared velocity model bundled with PAFNO4Wave",
+    "source": {
+      "x": 70,
+      "z": 8
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 35,
+      "z": 4
+    },
+    "time_s": 0.26
+  },
+  "03Otway": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Otway_vel_140x140.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.22069253027439117,
+        "rmse": 0.2541411817073822
+      },
+      "FNO": {
+        "rel_l2": 1.0486564636230469,
+        "rmse": 1.2075932025909424
+      },
+      "PAFNO": {
+        "rel_l2": 0.15573425590991974,
+        "rmse": 0.17933768033981323
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/03Otway_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/03Otway_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "prepared velocity model bundled with PAFNO4Wave",
+    "source": {
+      "x": 110,
+      "z": 16
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 55,
+      "z": 8
+    },
+    "time_s": 0.26
+  },
+  "04Overthrust": {
+    "data_path": "/home/llp/data/forward/PAFNO4Wave/dataset/test/Overthrust_vel_140x140.npy",
+    "frame_index": 25,
+    "grid_shape": [
+      140,
+      140
+    ],
+    "grid_spacing_m": 5.0,
+    "methods": {
+      "AFNO": {
+        "rel_l2": 0.4589172303676605,
+        "rmse": 0.34745723009109497
+      },
+      "FNO": {
+        "rel_l2": 1.3532308340072632,
+        "rmse": 1.0245634317398071
+      },
+      "PAFNO": {
+        "rel_l2": 0.3679329454898834,
+        "rmse": 0.27857083082199097
+      }
+    },
+    "outputs": {
+      "pdf": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/04Overthrust_140x140.pdf",
+      "png": "/home/llp/data/forward/PAFNO4Wave/paper_plot/03_OOD/04Overthrust_140x140.png"
+    },
+    "physical_extent_m": [
+      700.0,
+      700.0
+    ],
+    "pml_physical_width_m": 200.0,
+    "resampling": "prepared velocity model bundled with PAFNO4Wave",
+    "source": {
+      "x": 110,
+      "z": 16
+    },
+    "source_amplitude_scale": 4.0,
+    "source_at_70x70": {
+      "x": 55,
+      "z": 8
+    },
+    "time_s": 0.26
+  }
+}
